@@ -38,7 +38,7 @@
     <ProjectReference Include="..\net481SQL-server\SecureLibrary-SQL.csproj" />
     <PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
     <PackageReference Include="MSTest.TestAdapter" Version="4.5.3" />
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <!-- SqlClient restores the nearest shared graph at its minimum version. These pins keep that graph on the 11.0.1 servicing release. -->
     <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
